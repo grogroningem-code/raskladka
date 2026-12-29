@@ -1,0 +1,9 @@
+.build/
+build/
+dist/
+build-test.log
+.DS_Store
+*.zip
+.swiftpm/
+*.p12
+*.pem
